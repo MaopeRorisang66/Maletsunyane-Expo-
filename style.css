@@ -1,0 +1,100 @@
+css
+
+body {
+font-family: arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f4f9f9;
+
+}
+
+header {
+background: #0b3d91;
+color: white;
+padding: 15px;
+text-align: center;
+
+}
+
+nav  {
+background: #062f6b;
+padding: 10px
+text-align: center;
+
+}
+
+nav a {
+color: white
+margin: 15px;
+text-decoration: none;
+font-weight: bold;
+
+}
+
+nav a:hover {
+color: #ffd700:
+
+}
+
+.banner {
+background: url (link);
+height: 400px;
+background-size: cover;
+background-position: center;
+color: white;
+text-align: center;
+padding-top: 150px;
+font-size: 30px;
+font-weight: bold;
+
+]
+
+.container {
+padding: 20px
+
+}
+
+footer {
+background: #0b3d91;
+color: white;
+text-align: center;
+padding: 10px
+
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+
+}
+
+table, th, td {
+border: 1px solid #333
+
+}
+
+th, td {
+padding: 10px;
+text-allign: center;
+
+}
+
+form input, form select, form textarea {
+width: 100%;
+padding: 8px
+margin: 5px 0;
+
+}
+
+button {
+background: #0b3d91;
+color: white;
+padding: 10px
+border: none;
+cursor: pointer;
+
+}
+
+button:hover {
+background: #062f6b;
+]
